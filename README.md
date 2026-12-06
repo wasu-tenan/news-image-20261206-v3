@@ -1,12 +1,10 @@
 # The World on Sunday — 6 December 2026, in one image
 
-![Sunday 6 December 2026](https://img.shields.io/badge/date-Sunday%206%20December%202026-navy)
-![Stories](https://img.shields.io/badge/stories-38-brightgreen)
-![Regions](https://img.shields.io/badge/regions-13-blue)
-![Renderer](https://img.shields.io/badge/renderer-Python%20stdlib%20only-orange)
-![Size](https://img.shields.io/badge/image-1024x1024%20PNG-lightgrey)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/wasu-tenan/news-image-20261206-v3/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/wasu-tenan/news-image-20261206-v3/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-Reference: `2mmz0hmg`
+Reference: `2mmz0hmg` — entry for the [news-image-20261206 bounty on make.fun](https://make.fun/bounty/news-image-20261206).
 
 ## What this is
 
